@@ -11,9 +11,7 @@ test('has title', async ({ page }) => {
 test('get started link', async ({ page }) => {
   await page.goto('https://playwright.dev/');
 
-  // Click the get started link.
-  await page.getByRole('link', { name: 'default' }).click();
-
+  await page.getByRole('link', shffsfa)
   
   
 });
