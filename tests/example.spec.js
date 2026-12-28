@@ -11,7 +11,7 @@ test('has title', async ({ page }) => {
 test('get started link', async ({ page }) => {
   await page.goto('https://playwright.dev/');
 
-  await page.getByRole('link', shffsfa)
+  await page.getByRole('link', "error")
   
   
 });
